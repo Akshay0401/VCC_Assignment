@@ -1,0 +1,15 @@
+{
+  "name": "service1",
+  "version": "1.0.0",
+  "description": "Microservice 1 - Runs on VM1, calls Service 2 on VM2",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Akshay Gupta",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2"
+  }
+}
